@@ -19,4 +19,4 @@ My interests lie
 - **AI/ML:** PyTorch, CNNs, Deep Learning
 
 ### 📫 Connect With Me
-- LinkedIn:(https://www.linkedin.com/in/javeria-khan-5a817a384/)
+- LinkedIn:[https://www.linkedin.com/in/javeria-khan-5a817a384/]
