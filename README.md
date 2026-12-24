@@ -6,11 +6,13 @@ I'm a Computer and Information Sciences student passionate about building intell
 
 My interests lie in Robotics, Computer Vision, and Embodied AI, particularly in developing robots that can perceive, understand, and interact with their environments.
 
+
 <div align="center">
-  <img src="./assets/Jk.png"
+  <img src="assets/Jk.gif"
        width="100%"
-       alt="JK Robotics Lab - Robotics and AI"/>
+       alt="JK Robotics Lab animated banner"/>
 </div>
+
 
 ### 🔬 Areas of Interest
 - 🤖 Robotics & Robot Manipulation
