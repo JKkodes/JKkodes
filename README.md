@@ -1,4 +1,4 @@
-# Hi, I'm Javeria Khan 👋
+# Hi, I'm Javeria 👋
 
 ### Computer & Information Sciences Student | Robotics | Computer Vision | AI
 
