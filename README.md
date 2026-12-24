@@ -7,7 +7,7 @@
 </div>
 
 I'm a Computer and Information Sciences student passionate about building intelligent systems that connect Artificial Intelligence with the physical world.
-My interests lie 
+My interests lie in
 - 🤖 Robotics & Robot Manipulation
 - 👁️ Computer Vision
 - 🧠 Artificial Intelligence & Machine Learning
