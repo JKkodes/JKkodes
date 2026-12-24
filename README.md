@@ -25,9 +25,6 @@ My interests lie in Robotics, Computer Vision, and Embodied AI, particularly in 
 - **AI/ML:** PyTorch, CNNs, Deep Learning
 - **Robotics:** UFactory Lite6, Webots
 
-### 🚀 Featured Projects
-- **Chess-Playing Robot:** A vision-guided robotic arm that plays chess against a human using computer vision and deep learning.
-- **CB-MARL:** Exploring channel-boosted critics for multi-agent reinforcement learning.
 
 ### 📚 Currently Exploring
 - Embodied AI
@@ -37,4 +34,4 @@ My interests lie in Robotics, Computer Vision, and Embodied AI, particularly in 
 
 ### 📫 Connect With Me
 - GitHub: [@JKkodes](https://github.com/JKkodes)
-- LinkedIn: [Add your LinkedIn URL](YOUR_LINKEDIN_URL)
+- LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/in/javeria-khan-5a817a384/)
