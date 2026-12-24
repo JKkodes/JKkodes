@@ -1,17 +1,16 @@
 # Hi, I'm Javeria 👋
 
-### Computer & Information Sciences Student | Robotics | Computer Vision | AI
-
-I'm a Computer and Information Sciences student passionate about building intelligent systems that connect Artificial Intelligence with the physical world.
-
-My interests lie in Robotics, Computer Vision, and Embodied AI, particularly in developing robots that can perceive, understand, and interact with their environments.
-
-
 <div align="center">
   <img src="assets/Jk.gif"
        width="100%"
        alt="JK Robotics Lab animated banner"/>
 </div>
+
+### Computer & Information Sciences Student | Robotics | Computer Vision | AI
+
+I'm a Computer and Information Sciences student passionate about building intelligent systems that connect Artificial Intelligence with the physical world.
+
+My interests lie in Robotics, Computer Vision, and Embodied AI, particularly in developing robots that can perceive, understand, and interact with their environments.
 
 
 ### 🔬 Areas of Interest
