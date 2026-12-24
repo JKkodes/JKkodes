@@ -17,6 +17,3 @@ My interests lie
 ### 🛠️ Technologies & Tools
 - **Languages:** Python, C++
 - **AI/ML:** PyTorch, CNNs, Deep Learning
-
-### 📫 Connect With Me
-- LinkedIn: [Javeria Khan](https://www.linkedin.com/in/javeria-khan-5a817a384/)
