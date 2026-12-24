@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Javeria Khan 👋
 
-<!--
-**JKkodes/JKkodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer & Information Sciences Student | Robotics | Computer Vision | AI
 
-Here are some ideas to get you started:
+I'm a Computer and Information Sciences student passionate about building intelligent systems that connect Artificial Intelligence with the physical world.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests lie in Robotics, Computer Vision, and Embodied AI, particularly in developing robots that can perceive, understand, and interact with their environments.
+
+### 🔬 Areas of Interest
+- 🤖 Robotics & Robot Manipulation
+- 👁️ Computer Vision
+- 🧠 Artificial Intelligence & Machine Learning
+- 🌐 Embodied AI
+- 🎮 Simulation & Intelligent Systems
+
+### 🛠️ Technologies & Tools
+- **Languages:** Python, C++
+- **AI/ML:** PyTorch, CNNs, Deep Learning
+- **Robotics:** UFactory Lite6, Webots
+
+### 🚀 Featured Projects
+- **Chess-Playing Robot:** A vision-guided robotic arm that plays chess against a human using computer vision and deep learning.
+- **CB-MARL:** Exploring channel-boosted critics for multi-agent reinforcement learning.
+
+### 📚 Currently Exploring
+- Embodied AI
+- Robot Manipulation
+- Advanced Computer Vision
+- Deep Reinforcement Learning
+
+### 📫 Connect With Me
+- GitHub: [@JKkodes](https://github.com/JKkodes)
+- LinkedIn: [Add your LinkedIn URL](YOUR_LINKEDIN_URL)
