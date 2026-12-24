@@ -1,7 +1,7 @@
 # Hi, I'm Javeria 👋
 
 <div align="center">
-  <img src="assets/Jk.gif"
+  <img src="assets/JK.gif"
        width="100%"
        alt="JK Robotics Lab animated banner"/>
 </div>
