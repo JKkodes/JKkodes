@@ -15,6 +15,6 @@ My interests lie in
 - Embodied AI & World Models
 
 
-### 🛠️ Technologies & Tools
+### Technologies & Tools
 - **Languages:** Python, C++
 - **AI/ML:** PyTorch, CNNs, Reinforcement Learning
