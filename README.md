@@ -8,11 +8,11 @@
 
 I'm a Computer and Information Sciences student passionate about building intelligent systems that connect Artificial Intelligence with the physical world.
 My interests lie in
-- 🧠 Deep & Multi-Agent Reinforcement Learning
-- 🤖 Robotics & Robot Manipulation
-- 👁️ Computer Vision
-- ♟️ Game AI & Model-Based Planning
-- 🌐 Embodied AI & World Models
+- Deep & Multi-Agent Reinforcement Learning
+- Robotics & Robot Manipulation
+- Computer Vision
+- Model-Based Planning
+- Embodied AI & World Models
 
 
 ### 🛠️ Technologies & Tools
